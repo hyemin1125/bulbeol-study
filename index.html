@@ -113,7 +113,7 @@ to{transform:translateY(3px)}
 
 
 /* Full-viewport home only */
-body[data-view="home"]{min-height:100svh;background:radial-gradient(ellipse at 83% 66%,#ffdb52 0%,#ffe785 22%,rgba(255,239,166,.65) 42%,transparent 70%),linear-gradient(125deg,#fff 8%,#fff 32%,#fffbec 67%,#fff1b8 100%);background-attachment:fixed}
+body[data-view="home"]{min-height:100svh;background:#fff}
 body[data-view="home"] header{background:transparent;border-bottom-color:transparent}
 body[data-view="home"] main{width:100%;max-width:none}
 body[data-view="home"] .home-page{width:100%;padding:0}
@@ -121,7 +121,10 @@ body[data-view="home"] .home-hero{width:min(1250px,91%);margin:0 auto;min-height
 body[data-view="home"] .home-hero::after{display:none}
 body[data-view="home"] .home-scene{height:clamp(360px,48vw,490px)}
 @media(min-width:1001px){body[data-view="home"] .money-scene{scale:1.17}body[data-view="home"] .flight-bee{scale:1.10}}
-@media(max-width:760px){body[data-view="home"]{background:radial-gradient(ellipse at 72% 75%,#ffdb52 0%,#ffe785 30%,rgba(255,239,166,.6) 50%,transparent 76%),linear-gradient(160deg,#fff 12%,#fffdfa 36%,#fff1b8 100%)}body[data-view="home"] .home-hero{min-height:calc(100svh - 65px);align-content:center;padding:30px 0 24px;gap:24px}body[data-view="home"] .home-scene{height:290px}}
+@media(max-width:760px){body[data-view="home"] .home-hero{min-height:calc(100svh - 65px);align-content:center;padding:30px 0 24px;gap:24px}body[data-view="home"] .home-scene{height:290px}}
+
+/* Local, circular glow behind the gold coins */
+body[data-view="home"] .home-scene::before{content:"";position:absolute;left:50%;top:50%;width:min(100%,520px);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle closest-side,rgba(255,219,75,.48) 0%,rgba(255,224,100,.34) 32%,rgba(255,235,151,.16) 65%,transparent 100%);border-radius:50%;pointer-events:none;z-index:-2}
 </style></head>
 <body id="top"><header><nav><a class="brand" href="#home" aria-label="불벌 스터디 홈"><i class="mark"></i>불벌 스터디</a><a id="nav-record" href="#2026-12-20">스터디 기록</a><a id="nav-resources" href="#resources-1220">자료실</a></nav></header>
 <main><aside hidden><strong>스터디 기록</strong><details open><summary>2026년 12월</summary><a class="active" data-date="1220" href="#2026-12-20">12.20 일요일 · 두 번째 모임</a><a data-date="1213" href="#archive">12.13 일요일 · 첫 모임</a></details>
