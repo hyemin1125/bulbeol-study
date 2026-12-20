@@ -7,11 +7,216 @@
 @media(max-width:760px){nav{height:64px;gap:16px;font-size:13px}.brand{font-size:19px;gap:7px}.mark{width:28px;height:21px}nav a:nth-child(2){padding:20px 0 17px}main{display:block}aside{position:static;width:100%}aside section,aside strong{display:none}details{margin:16px 0;padding:0;border:0}article{padding-top:0}.hero{padding:26px 20px 100px}.bee{scale:.54;right:0;top:auto;bottom:0}.trail{right:20%;bottom:-96px}h1{font-size:clamp(27px,7vw,35px)}h2{font-size:23px}.intro{font-size:17px;margin:22px 0 28px}article section{padding:28px 0}.date{font-size:13px}}
 [hidden]{display:none!important}details a{background:#f5f5f5;font-weight:600}details a.active{background:#fff0b0;font-weight:800;color:#171717}.meeting-meta{font-size:14px;color:#777;margin:-24px 0 32px}.metrics,.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}.compare{grid-template-columns:repeat(2,minmax(0,1fr))}.metrics>div,.compare>div{background:#faf9f5;border:1px solid #eee8d8;border-radius:12px;padding:18px;min-width:0}.metrics strong{display:block;font-size:30px;line-height:1.1}.metrics span{display:block;font-size:14px;margin:7px 0 12px;color:#7a6740}.metrics b{display:block;font-size:14px}.metrics p,.compare p{font-size:14px;line-height:1.65;margin:10px 0 0}.note{font-size:14px;color:#777}ol{padding-left:22px}@media(max-width:760px){.metrics,.compare{grid-template-columns:1fr;gap:10px}.meeting-meta{margin:-12px 0 24px}.metrics>div{padding:16px}details a{display:inline-block;margin-right:6px;padding:8px 12px}}
 .tesla-breakdown{margin:22px 0}.revenue-bar{display:flex;height:18px;border-radius:9px;overflow:hidden;gap:3px}.revenue-labels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}.revenue-labels i{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:6px}.revenue-labels small{display:block;color:#777;font-size:13px;margin-top:4px}.tesla-number{display:block;font-size:clamp(24px,3vw,32px);line-height:1.3;margin:8px 0 0;letter-spacing:-.035em}@media(max-width:760px){.revenue-labels{grid-template-columns:1fr;gap:7px}.revenue-labels small{display:inline;margin-left:8px}}
+
+/* Home */
+body[data-view="home"] nav a:nth-child(2),body[data-view="resources"] nav a:nth-child(2){border-bottom-color:transparent}
+body[data-view="resources"] #nav-resources{border-bottom:3px solid #ffc800;padding:26px 0 22px}
+a:focus-visible,button:focus-visible{outline:3px solid #272219;outline-offset:5px;border-radius:5px}
+.home-page{width:100%;padding:48px 0 100px}
+.home-hero{min-height:510px;display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);align-items:center;position:relative;isolation:isolate;overflow:hidden;border-radius:26px;background:#ffdb49;padding:48px 5.5%;gap:18px}
+.home-hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.16;background:radial-gradient(#7f651e 1px,transparent 1px);background-size:20px 20px;mask-image:linear-gradient(to right,transparent 38%,#000 100%);pointer-events:none}
+.home-copy{position:relative;z-index:2}
+.home-kicker{font-size:15px;font-weight:750;letter-spacing:-.025em;margin-bottom:20px}
+.home-copy h1{font-size:clamp(42px,4.75vw,72px);font-weight:900;line-height:1.12;letter-spacing:-.085em;margin:0;word-break:keep-all}
+.home-copy p{font-size:clamp(18px,2.1vw,27px);margin:24px 0 34px;font-weight:650;color:#383020;letter-spacing:-.045em}
+.home-cta{display:inline-flex;gap:30px;align-items:center;justify-content:space-between;background:#191919;color:#fff;border-radius:12px;padding:15px 20px;font-size:16px;font-weight:750;transition:transform .2s,background .2s}
+.home-cta:hover{transform:translateY(-3px);background:#363027}
+.home-cta span{font-size:20px}
+.home-scene{height:400px;position:relative;min-width:0;isolation:isolate}
+.scene-orbit{position:absolute;left:8%;top:20%;width:84%;height:63%;border:2px dashed rgba(94,68,12,.35);border-radius:50%;transform:rotate(-20deg);z-index:-1}
+.orbit-two{left:17%;top:13%;width:68%;height:76%;transform:rotate(31deg);opacity:.42}
+.scene-spark{font-size:32px;line-height:1;position:absolute;color:#fff8df;filter:drop-shadow(1px 2px 0 #a77313);animation:sparkle 2.8s ease-in-out infinite alternate}
+.spark-one{top:14%;left:20%}
+.spark-two{bottom:20%;right:0;font-size:46px;animation-delay:.9s}
+.spark-three{top:16%;right:9%;font-size:25px;animation-delay:1.6s}
+@keyframes sparkle{from{opacity:.48;transform:scale(.8)}
+to{opacity:1;transform:scale(1.15)}
+}
+.money-scene{position:absolute;inset:0;margin:auto;width:min(280px,76%);height:255px;border:0;padding:0;background:transparent;cursor:pointer;transition:filter .2s;isolation:isolate}
+.money-scene:hover{filter:brightness(1.06)}
+.money-scene:focus-visible{outline-offset:8px}
+.money-scene::after{content:"";position:absolute;width:88%;height:24px;bottom:8px;left:6%;background:#71511144;filter:blur(10px);border-radius:50%;z-index:-2}
+.banknote{position:absolute;width:164px;height:85px;top:40px;left:16px;border:3px solid #263b2f;background:#75ad78;border-radius:10px;box-shadow:4px 5px 0 #304e32;transform:rotate(-20deg);z-index:-1}
+.banknote::before{content:"";position:absolute;inset:8px;border:2px solid #d5e6a4;border-radius:6px}
+.banknote::after{content:"";position:absolute;top:12px;left:10px;width:10px;height:10px;background:#d5e6a4;border-radius:50%;box-shadow:128px 48px #d5e6a4}
+.banknote-front{top:22px;left:49px;background:#b4cf79;transform:rotate(15deg)}
+.banknote-front i{position:absolute;display:grid;place-items:center;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border:2px solid #4b7345;border-radius:50%;color:#385b36;font-size:29px;font-weight:900;font-family:Arial,sans-serif;font-style:normal}
+.coin-stack{position:absolute;width:100px;height:48px;border:3px solid #a66a10;border-radius:50% / 22%;background:repeating-linear-gradient(to bottom,#ffd15d 0 13px,#b87516 13px 16px);box-shadow:inset -10px 0 0 #d78e22;bottom:18px}
+.coin-stack::before{content:"";position:absolute;left:-3px;right:-3px;height:24px;top:-3px;border:3px solid #a66a10;background:#ffe789;border-radius:50%}
+.stack-left{left:6px;height:64px;width:110px}
+.stack-right{right:9px;height:82px;width:118px;bottom:22px}
+.gold-coin{position:absolute;display:grid;place-items:center;width:147px;height:147px;left:57px;bottom:45px;border-radius:50%;background:#ffd149;border:5px solid #a96914;box-shadow:9px 6px 0 #be7b14,inset 0 0 0 7px #ffe998;transform:rotate(-13deg);color:#9c6113}
+.gold-coin::before{content:"";position:absolute;inset:15px;border:2px dashed #b57d25;border-radius:50%}
+.gold-coin span{font:900 68px/1 Arial,sans-serif;letter-spacing:-.09em;position:relative;left:-2px;text-shadow:0 2px #ffefad}
+.coin-mini{position:absolute;display:grid;place-items:center;width:58px;height:58px;bottom:8px;right:51px;border-radius:50%;background:#ffe378;color:#9c6113;border:3px solid #a96914;box-shadow:4px 4px 0 #be7b14,inset 0 0 0 3px #ffefad;font:900 28px Arial,sans-serif;transform:rotate(21deg)}
+.money-scene.coin-hop{animation:coinHop .58s cubic-bezier(.3,.8,.3,1)}
+@keyframes coinHop{0%,100%{transform:translateY(0)}
+35%{transform:translateY(-18px) rotate(-2deg)}
+65%{transform:translateY(2px) rotate(1deg)}
+}
+.flight-bee{position:absolute;width:108px;height:89px;z-index:3;pointer-events:none;animation:bee-flight 9s linear infinite;left:15%;top:32%;transform:translate(-50%,-50%) rotate(-12deg)}
+.home-bee{width:100%;height:100%;position:relative;animation:bee-bob .5s ease-in-out infinite alternate}
+.home-bee-body{position:absolute;top:30px;left:4px;width:94px;height:61px;border:3px solid #211b12;border-radius:51% 48% 48% 52%;background:linear-gradient(90deg,#ffca29 0 19%,#1e1a15 19% 34%,#ffca29 34% 46%,#1e1a15 46% 57%,#ffcf38 57%);box-shadow:0 4px 0 #ae762c44;z-index:2}
+.bee-face{position:absolute;width:36px;height:49px;right:4px;top:4px;border-radius:50%;background:#ffcf38}
+.bee-eyes{position:absolute;left:7px;top:15px;width:5px;height:8px;border-radius:50%;background:#201b13;box-shadow:15px 0 #201b13}
+.bee-blush{position:absolute;left:2px;top:26px;width:7px;height:4px;background:#ed986b;border-radius:50%;box-shadow:24px 0 #ed986b}
+.bee-mouth{position:absolute;left:14px;top:24px;width:8px;height:6px;border:2px solid #201b13;border-top:0;border-radius:0 0 8px 8px}
+.home-wing{position:absolute;width:31px;height:47px;border:2.5px solid #242018;background:#fffaf0;border-radius:65% 75% 50% 50%;top:0;left:24px;z-index:1;transform-origin:50% 90%;animation:wingFlutter .16s ease-in-out infinite alternate}
+.wing-right{left:49px;top:-6px;animation-direction:alternate-reverse}
+.home-antenna{position:absolute;width:2.5px;height:17px;border-radius:4px;background:#241d13;top:18px;right:22px;transform:rotate(24deg);z-index:2}
+.ant-left{right:36px;transform:rotate(-18deg)}
+.home-antenna::after{content:"";position:absolute;width:7px;height:7px;top:-2px;left:-2px;background:#241d13;border-radius:50%}
+.home-stinger{position:absolute;top:55px;left:-4px;width:17px;height:12px;background:#241d13;clip-path:polygon(0 50%,100% 0,100% 100%)}
+@keyframes wingFlutter{from{transform:rotate(-23deg) scaleY(1)}
+to{transform:rotate(25deg) scaleY(.79)}
+}
+@keyframes bee-bob{from{transform:translateY(-2px)}
+to{transform:translateY(3px)}
+}
+@keyframes bee-flight{0%,100%{left:14%;top:34%;transform:translate(-50%,-50%) rotate(-20deg)}
+15%{left:29%;top:15%;transform:translate(-50%,-50%) rotate(-10deg)}
+30%{left:62%;top:12%;transform:translate(-50%,-50%) rotate(10deg)}
+45%{left:84%;top:34%;transform:translate(-50%,-50%) rotate(30deg)}
+56%{left:83%;top:67%;transform:translate(-50%,-50%) rotate(8deg) scaleX(-1)}
+72%{left:56%;top:87%;transform:translate(-50%,-50%) rotate(-12deg) scaleX(-1)}
+87%{left:22%;top:76%;transform:translate(-50%,-50%) rotate(12deg) scaleX(-1)}
+95%{left:13%;top:46%;transform:translate(-50%,-50%) rotate(-18deg) scaleX(-1)}
+}
+.home-records{border:0;padding:52px 0 0}
+.home-section-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;gap:16px}
+.home-section-header h2{margin:0;font-size:28px}
+.home-section-header a{font-weight:650;font-size:15px;color:#555}
+.home-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.home-card{position:relative;padding:25px 58px 25px 26px;min-height:184px;border:1px solid #e9e3d4;border-radius:18px;background:#fffdf6;transition:transform .22s,box-shadow .22s,border-color .22s}
+.home-card:hover{transform:translateY(-4px);box-shadow:0 9px 22px #231a0410;border-color:#d6a928}
+.home-card .card-date{font-size:13px;color:#726245;font-weight:700}
+.home-card h3{font-size:23px;line-height:1.4;letter-spacing:-.05em;margin:10px 0}
+.home-card p{font-size:14px;color:#68645c;margin:8px 0 0}
+.card-arrow{position:absolute;right:20px;bottom:24px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#ffdf61;font-size:21px;font-weight:700}
+.home-card:nth-child(2){background:#fff;border-color:#e5e5e5}
+.home-card:nth-child(2) .card-arrow{background:#f0eee9}
+@media(max-width:1000px){.home-hero{min-height:430px;padding:32px 4%;gap:10px}
+.home-scene{height:340px}
+.home-copy h1{font-size:clamp(38px,5vw,56px)}
+.money-scene{transform:scale(.85)}
+.money-scene.coin-hop{animation:coinHopSmall .58s cubic-bezier(.3,.8,.3,1)}
+@keyframes coinHopSmall{0%,100%{transform:scale(.85) translateY(0)}
+35%{transform:scale(.85) translateY(-18px) rotate(-2deg)}
+65%{transform:scale(.85) translateY(2px)}
+}
+.flight-bee{scale:.84}
+}
+@media(max-width:760px){body[data-view="resources"] #nav-resources{padding:20px 0 17px}
+.home-page{padding:20px 0 65px}
+.home-hero{grid-template-columns:1fr;min-height:0;padding:30px 24px 12px;gap:4px;border-radius:20px}
+.home-copy h1{font-size:clamp(37px,8.8vw,54px)}
+.home-kicker{font-size:13px;margin-bottom:14px}
+.home-copy p{margin:15px 0 22px;font-size:19px}
+.home-cta{padding:12px 16px;gap:22px;font-size:14px}
+.home-scene{height:280px;max-width:400px;width:100%;margin:auto}
+.home-hero::after{mask-image:linear-gradient(to bottom,transparent 35%,#000 100%)}
+.money-scene{scale:.84}
+.flight-bee{scale:.70}
+.scene-spark{font-size:24px}
+.spark-two{font-size:32px}
+.home-records{padding:34px 0 0}
+.home-section-header h2{font-size:22px}
+.home-section-header a{font-size:13px}
+.home-card-grid{grid-template-columns:1fr;gap:12px}
+.home-card{min-height:145px;padding:20px 54px 20px 20px}
+.home-card h3{font-size:21px}
+.home-card p{font-size:13px}
+.card-arrow{right:18px;bottom:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+.flight-bee,.home-bee,.home-wing,.scene-spark,.money-scene.coin-hop{animation:none!important}
+.home-cta,.home-card{transition:none}
+}
+
 </style></head>
-<body id="top"><header><nav><a class="brand" href="#top"><i class="mark"></i>불벌 스터디</a><a id="nav-record" href="#2026-12-20">스터디 기록</a><a id="nav-resources" href="#resources-1220">자료실</a></nav></header>
-<main><aside><strong>스터디 기록</strong><details open><summary>2026년 12월</summary><a class="active" data-date="1220" href="#2026-12-20">12.20 일요일 · 두 번째 모임</a><a data-date="1213" href="#archive">12.13 일요일 · 첫 모임</a></details>
-<section data-menu="1220"><small>이날 나눈 이야기</small><a class="on" href="#valuation">PER, PBR, ROE</a><a href="#tesla">혜민 · 테슬라</a><a href="#yen">가인 · 엔화</a><a href="#housing">지수 · 부동산</a><a href="#next-1220">다음 스터디</a><a href="#resources-1220">함께 본 자료</a></section><section data-menu="1213" hidden><small>이날 나눈 이야기</small><a class="on" href="#rates">금리와 물가</a><a href="#market">시장의 등락과 장기 투자</a><a href="#ai">AI 투자와 현금흐름</a><a href="#next">다음 모임 질문</a><a href="#resources">함께 본 자료</a></section></aside>
-<article id="2026-12-20" data-meeting="1220">
+<body id="top"><header><nav><a class="brand" href="#home" aria-label="불벌 스터디 홈"><i class="mark"></i>불벌 스터디</a><a id="nav-record" href="#2026-12-20">스터디 기록</a><a id="nav-resources" href="#resources-1220">자료실</a></nav></header>
+<main><aside hidden><strong>스터디 기록</strong><details open><summary>2026년 12월</summary><a class="active" data-date="1220" href="#2026-12-20">12.20 일요일 · 두 번째 모임</a><a data-date="1213" href="#archive">12.13 일요일 · 첫 모임</a></details>
+<section data-menu="1220" hidden><small>이날 나눈 이야기</small><a class="on" href="#valuation">PER, PBR, ROE</a><a href="#tesla">혜민 · 테슬라</a><a href="#yen">가인 · 엔화</a><a href="#housing">지수 · 부동산</a><a href="#next-1220">다음 스터디</a><a href="#resources-1220">함께 본 자료</a></section><section data-menu="1213" hidden><small>이날 나눈 이야기</small><a class="on" href="#rates">금리와 물가</a><a href="#market">시장의 등락과 장기 투자</a><a href="#ai">AI 투자와 현금흐름</a><a href="#next">다음 모임 질문</a><a href="#resources">함께 본 자료</a></section></aside>
+<article id="home" data-meeting="home" class="home-page">
+<div class="home-hero">
+<div class="home-copy">
+<div class="home-kicker">일요일 경제 스터디</div>
+<h1>경제, 재테크<br>나도 할 수 있다!</h1>
+<p>꾸준히 조금씩 알아가자</p>
+<a class="home-cta" href="#2026-12-20">스터디 기록 보기 <span aria-hidden="true">→</span>
+</a>
+</div>
+<div class="home-scene" aria-label="동전과 지폐 주위를 날아다니는 불벌 캐릭터">
+<div class="scene-orbit" aria-hidden="true">
+</div>
+<div class="scene-orbit orbit-two" aria-hidden="true">
+</div>
+<span class="scene-spark spark-one" aria-hidden="true">✦</span>
+<span class="scene-spark spark-two" aria-hidden="true">✧</span>
+<span class="scene-spark spark-three" aria-hidden="true">✦</span>
+<button type="button" class="money-scene" id="money-scene" aria-label="동전을 톡톡 눌러보기" title="동전을 톡톡 눌러봐!">
+<span class="banknote banknote-back" aria-hidden="true">
+</span>
+<span class="banknote banknote-front" aria-hidden="true">
+<i>₩</i>
+</span>
+<span class="coin-stack stack-left" aria-hidden="true">
+</span>
+<span class="coin-stack stack-right" aria-hidden="true">
+</span>
+<span class="gold-coin" aria-hidden="true">
+<span>₩</span>
+</span>
+<span class="coin-mini" aria-hidden="true">₩</span>
+</button>
+<div class="flight-bee" aria-hidden="true">
+<div class="home-bee">
+<i class="home-wing wing-left">
+</i>
+<i class="home-wing wing-right">
+</i>
+<i class="home-antenna ant-left">
+</i>
+<i class="home-antenna ant-right">
+</i>
+<i class="home-stinger">
+</i>
+<div class="home-bee-body">
+<i class="bee-face">
+<i class="bee-eyes">
+</i>
+<i class="bee-blush">
+</i>
+<i class="bee-mouth">
+</i>
+</i>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section class="home-records">
+<div class="home-section-header">
+<h2>우리의 스터디 기록</h2>
+<a href="#2026-12-20">전체 기록 →</a>
+</div>
+<div class="home-card-grid">
+<a class="home-card" href="#2026-12-20">
+<div class="card-date">2026. 12. 20. 일요일</div>
+<h3>기업의 가치와<br>돈이 움직이는 이유</h3>
+<p>PER·PBR·ROE, 테슬라, 엔화와 금리</p>
+<span class="card-arrow" aria-hidden="true">↗</span>
+</a>
+<a class="home-card" href="#archive">
+<div class="card-date">2026. 12. 13. 일요일</div>
+<h3>금리부터 AI 투자까지,<br>돈의 흐름을 읽는 법</h3>
+<p>금리, 물가, 장기 투자와 AI 산업</p>
+<span class="card-arrow" aria-hidden="true">↗</span>
+</a>
+</div>
+</section>
+</article>
+<article id="2026-12-20" data-meeting="1220" hidden>
 <div class="hero"><div class="date">2026. 12. 20. 일요일　·　두 번째 모임</div><h1>기업의 가치와<br>돈이 움직이는 이유</h1><div class="trail"></div><div class="bee" aria-hidden="true"><i class="eye"></i><i class="smile"></i></div></div>
 <p class="intro">PER, PBR, ROE를 설명하는 쇼츠를 함께 보며 시작했어. 테슬라의 미래가치부터 엔화와 금리의 관계, 다음에 공부할 부동산 대출까지 이야기했어.</p><p class="meeting-meta">참석자: 혜민, 가인, 지수 · Zoom 온라인 미팅</p>
 <section id="valuation"><h2>01. 함께 공부한 PER, PBR, ROE</h2><p>지수가 공유한 쇼츠를 함께 보며 기업 가치평가의 기본 개념을 익혔어.</p><div class="metrics"><div><strong>PER</strong><span>주가수익비율</span><b>시가총액 ÷ 당기순이익</b><p>기업이 벌어들이는 이익의 몇 배에 거래되고 있는가?</p></div><div><strong>PBR</strong><span>주가순자산비율</span><b>시가총액 ÷ 자기자본</b><p>기업의 장부상 순자산 대비 시장에서 얼마나 높은 가치로 평가받는가?</p></div><div><strong>ROE</strong><span>자기자본이익률</span><b>당기순이익 ÷ 평균 자기자본 × 100</b><p>기업이 자기자본으로 얼마나 효율적으로 이익을 내는가?</p></div></div><blockquote>PER과 PBR은 주가 수준을, ROE는 자본의 수익성을 살펴보는 지표야. 하나의 숫자만으로 기업의 가치를 단정할 수는 없어.</blockquote><h3>슈카의 예시로 직접 계산해 봤어</h3><p>자기자본 100억 원으로 만든 회사가 1년 동안 10억 원의 순이익을 냈고, 상장 후 시가총액이 200억 원이라면?</p><div class="metrics"><div><strong>10%</strong><span>ROE</span><b>10억 ÷ 100억 × 100</b><p>자기자본 대비 이익률</p></div><div><strong>2배</strong><span>PBR</span><b>200억 ÷ 100억</b><p>장부상 순자산 대비 시장 평가</p></div><div><strong>20배</strong><span>PER</span><b>200억 ÷ 10억</b><p>연간 순이익 대비 시장 평가</p></div></div><h3>같은 지표라도 기업마다 다르게 보는 이유</h3><p>쇼츠를 여러 번 되돌려 보며 IT·플랫폼 기업과 부동산 등 보유 자산이 많은 전통 산업의 차이를 이야기했어. 지수는 성장 여력이 큰 회사와 이미 큰 자산을 보유한 회사의 시장 평가가 다르게 나타날 수 있다는 예시를 들었어.</p><ul><li>PER은 이익에 비해 시장이 매긴 가격이 얼마나 높은지, PBR은 장부상 순자산에 비해 시장 가격이 얼마나 높은지 보여줘.</li><li>같은 자본을 가진 기업이라도 이익을 내는 능력과 성장 기대, 사업 구조가 다르면 시장 평가도 달라질 수 있어. 업종별로 정해진 정상 PER·PBR이 있는 것은 아니야.</li><li>성장 기업에는 PER, 자산 보유 기업에는 PBR이 참고가 될 수 있지만 어느 한 지표만으로 좋고 나쁨을 판단하기는 어려워.</li></ul><blockquote>오늘의 공통 목표는 세 지표의 뜻을 제대로 이해하고 기업 분석에 적용할 수 있는 기준을 만드는 것이었어.</blockquote><div class="links"><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=CUTR6_ZJPRU">주식지표 PER 완벽이해 1분컷 · 함께 본 쇼츠</a><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=7VDvW1zCZ8c">슈카 · 재테크, 지금도 안늦었다 (지수 추가 추천 · 1.25배속)</a></div></section>
@@ -57,8 +262,9 @@
 <a target="_blank" rel="noopener" href="https://mickeyhkim.github.io/v3/">미키킴 홈페이지</a>
 <a target="_blank" rel="noopener" href="https://elated-glue-b4c.notion.site/AI-4353a40b8ea080a18931c79da738362d?source=copy_link">스터디원이 공유한 AI 자료 · Notion</a></section><a href="#top" class="top">맨 위로 ↑</a></article></main>
 <script>
-const meetings=[...document.querySelectorAll('[data-meeting]')],menus=[...document.querySelectorAll('[data-menu]')];let active='1220';
-function choose(){const target=document.getElementById(decodeURIComponent(location.hash.slice(1))),article=target?.closest('[data-meeting]');if(article)active=article.dataset.meeting;meetings.forEach(a=>a.hidden=a.dataset.meeting!==active);menus.forEach(a=>a.hidden=a.dataset.menu!==active);document.querySelectorAll('[data-date]').forEach(a=>{a.classList.toggle('active',a.dataset.date===active);if(a.dataset.date===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.getElementById('nav-record').href=active==='1220'?'#2026-12-20':'#archive';document.getElementById('nav-resources').href=active==='1220'?'#resources-1220':'#resources';if(target&&article)requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));highlight()}
-function highlight(){const links=[...document.querySelectorAll('[data-menu="'+active+'"] a')],current=links.filter(a=>document.getElementById(a.hash.slice(1)).getBoundingClientRect().top<=150).pop()||links[0],last=innerHeight+scrollY>=document.documentElement.scrollHeight-3;links.forEach(a=>a.classList.toggle('on',a===(last?links.at(-1):current)))}
+const meetings=[...document.querySelectorAll('[data-meeting]')],menus=[...document.querySelectorAll('[data-menu]')];let active='home';const aside=document.querySelector('main aside');
+function choose(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch(e){id=''};const target=document.getElementById(id),article=target?.closest('[data-meeting]');if(!id||id==='home')active='home';else if(article)active=article.dataset.meeting;meetings.forEach(a=>a.hidden=a.dataset.meeting!==active);aside.hidden=active==='home';menus.forEach(a=>a.hidden=a.dataset.menu!==active);document.querySelectorAll('[data-date]').forEach(a=>{a.classList.toggle('active',a.dataset.date===active);if(a.dataset.date===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.getElementById('nav-record').href=active==='1213'?'#archive':'#2026-12-20';document.getElementById('nav-resources').href=active==='1213'?'#resources':'#resources-1220';document.body.dataset.view=active==='home'?'home':id.startsWith('resources')?'resources':'record';if(active==='home'||id==='top')requestAnimationFrame(()=>window.scrollTo({top:0}));else if(target&&article)requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));highlight()}
+function highlight(){if(active==='home')return;const links=[...document.querySelectorAll('[data-menu="'+active+'"] a')],current=links.filter(a=>document.getElementById(a.hash.slice(1)).getBoundingClientRect().top<=150).pop()||links[0],last=innerHeight+scrollY>=document.documentElement.scrollHeight-3;links.forEach(a=>a.classList.toggle('on',a===(last?links.at(-1):current)))}
+const money=document.getElementById('money-scene');money.addEventListener('click',()=>{money.classList.remove('coin-hop');void money.offsetWidth;money.classList.add('coin-hop')});money.addEventListener('animationend',()=>money.classList.remove('coin-hop'));
 addEventListener('hashchange',choose);addEventListener('scroll',highlight,{passive:true});choose();
 </script></body></html>
